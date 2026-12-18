@@ -2,7 +2,7 @@
 
 # Medfile API
 
-Wersja API: 1.6
+Wersja API: 1.8
 
 Kontakt: integracja@medfile.pl
 
@@ -24,6 +24,8 @@ Kontakt: integracja@medfile.pl
     8. [Usługi](./docs/Przypadki-użycia-usługi.md#usługi)
     9. [Recepty](./docs/Przypadki-użycia-recepty.md#recepty)
     10. [Wiadomości SMS](./docs/Przypadki-użycia-sms.md#wiadomości-sms)
+    11. [Formularze (Questionnaire, QuestionnaireResponse)](./docs/Przypadki-użycia-formularze.md#formularze) - wersja robocza, obecnie tylko w środowisku testowym
+        1. [Zapis wypełnień formularzy](./docs/Przypadki-użycia-formularze-zapis.md#zapis-wypełnień-formularzy)
 4. [Faq](./docs/Faq.md)
 5. [Aplikacja demonstracyjna](./demo/README.md)
 6. [Historia zmian](./docs/Historia-zmian.md)
