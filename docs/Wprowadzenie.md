@@ -2,8 +2,8 @@
 
 ## Słownik pojęć
 
-1. **UUID konta** / **ID klienta** identyfikator klienta w formacie UUID. Można go pobrać z Moje konto / Własna autoryzacja. UUID konta to synonim UUID użytkownika, który jest właścicielem konta. Każdy dodatkowy pracownik na koncie posiada swoje unikalne UUID.
-2. **Własna autoryzacja** nazwa modułu w aplikacji Medfile App odpowiedzialna za wgranie klucza publicznego integratora.
+1. **UUID konta** / **ID klienta** identyfikator klienta w formacie UUID. Można go odczytać w Moje konto > Centrum zarządzania API, zakładka „API do zarządzania danymi w Medfile” (sekcja „Ważne informacje”). UUID konta to synonim UUID użytkownika, który jest właścicielem konta. Każdy dodatkowy pracownik na koncie posiada swoje unikalne UUID.
+2. **Auth Service API** usługa w aplikacji Medfile App (w Marketplace: „API FHIR Własna autoryzacja”), w której ustawieniach wgrywa się klucz publiczny integratora.
 3. **Medfile Auth Service** usługa autoryzacji.
 4. **Medfile API (FHIR)** usługa API w standardzie FHIR.
 
@@ -21,10 +21,10 @@
 Przed rozpoczęciem autoryzacji klient musi zarejestrować swój klucz publiczny RSA256 w aplikacji Medfile App:
 
 1. Wygeneruj parę kluczy RSA256 (procedura opisana w [Specyfikacji Auth Service](./Specyfikacja-Medfile-Auth-Service.md)).
-2. Zaloguj się do Medfile App i przejdź do **Moje Konto > Własna autoryzacja**.
-3. Wgraj plik klucza publicznego (`public_key.pem`).
+2. Zaloguj się do Medfile App i przejdź do **Moje konto > Centrum zarządzania API**, zakładka **API do zarządzania danymi w Medfile**.
+3. W sekcji **Plik klucza publicznego** (pod kartą **Auth Service API**) wgraj plik klucza publicznego (`public_key.pem`).
 
-Jeśli usługa **Własna autoryzacja** nie jest dostępna na koncie, należy ją zakupić w **Marketplace** w aplikacji Medfile lub poprosić o aktywację wysyłając wiadomość na adres integracja@medfile.pl.
+Jeśli usługa **Auth Service API** nie jest aktywna na koncie, należy ją zakupić w **Marketplace** w aplikacji Medfile lub poprosić o aktywację wysyłając wiadomość na adres integracja@medfile.pl.
 
 Klucz publiczny jest niezbędny do weryfikacji podpisu master token przez Auth Service.
 

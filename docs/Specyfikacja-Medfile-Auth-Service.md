@@ -8,7 +8,7 @@ W procesie uzyskiwania dostępu do systemów Medfile biorą udział następując
 
 - Klient, czyli podmiot żądający dostępu do wybranego systemu/usługi (np: Medfile FHIR API)
 - AuthService, czyli centralny serwer autoryzacyjny weryfikujący tożsamość klienta na podstawie MasterToken oraz emitujący ChildToken, pozwalający na dostęp do systemu docelowego
-- Aplikacja Medfile, przechowująca klucz publiczny w usłudze 'Własna autoryzacja'
+- Aplikacja Medfile, przechowująca klucz publiczny w usłudze 'Auth Service API'
 - System docelowy (np. Medfile FHIR API) do którego klient chce uzyskać dostęp
 
 Proces przebiega następująco:
@@ -28,7 +28,7 @@ W dalszej części instrukcji, poszczególne kroki procesu zostały szczegółow
 ## Co będzie potrzebne
 
 - konto w aplikacji Medfile (np: testowe w środowisku UAT),
-- aktywna usługa 'Własna autoryzacja' w Medfile
+- aktywna usługa 'Auth Service API' w Medfile (w Marketplace: 'API FHIR Własna autoryzacja')
 - Unikatowy identyfikator UUID konta, na które wgrywany będzie klucz publiczny (issuer) — widoczny w Medfile w linku do otwartego zasobu
 - Unikatowy identyfikator UUID użytkownika lub UUID konta, które ma być zautoryzowane w systemie docelowym — widoczny w Medfile w linku do otwartego zasobu (FHIR API akceptuje wyłącznie identyfikatory w formacie UUID, identyfikatory liczbowe są odrzucane)
 - para kluczy RSA256 (prywatny + publiczny),
@@ -48,9 +48,9 @@ Uwaga: można użyć 4096 bitów.
 ## Krok 2: Wgraj klucz publiczny do Medfile
 
 1. Zaloguj się do konta w aplikacji Medfile.
-2. Upewnij się, że usługa 'Własna autoryzacja' jest aktywna. Jeśli nie, aktywuj ją.
-3. Przejdź do konfiguracji usługi 'Własna autoryzacja' w Menu \> Moje Konto. (`/authorization_jwt_manage`)
-4. Wgraj plik w okienku wgrywania certyfikatu `public_key.pem`.
+2. Przejdź do Menu \> Moje konto \> Centrum zarządzania API, zakładka 'API do zarządzania danymi w Medfile'.
+3. Upewnij się, że usługa 'Auth Service API' jest aktywna. Jeśli nie, aktywuj ją.
+4. W sekcji 'Plik klucza publicznego' wgraj plik `public_key.pem`.
 
 Ten krok jest wymagany, aby system mógł zweryfikować podpis MasterToken JWT.
 
