@@ -24,7 +24,7 @@ Przed rozpoczęciem autoryzacji klient musi zarejestrować swój klucz publiczny
 2. Zaloguj się do Medfile App i przejdź do **Moje konto > Centrum zarządzania API**, zakładka **API do zarządzania danymi w Medfile**.
 3. W sekcji **Plik klucza publicznego** (pod kartą **Auth Service API**) wgraj plik klucza publicznego (`public_key.pem`).
 
-Jeśli usługa **Auth Service API** nie jest aktywna na koncie, należy ją zakupić w **Marketplace** w aplikacji Medfile lub poprosić o aktywację wysyłając wiadomość na adres integracja@medfile.pl.
+Jeśli usługa **Auth Service API** nie jest aktywna na koncie, należy ją zakupić w **Marketplace** w aplikacji Medfile.
 
 Klucz publiczny jest niezbędny do weryfikacji podpisu master token przez Auth Service.
 
