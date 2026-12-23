@@ -18,7 +18,7 @@ W polu `sub` master tokenu podaj domenę Medfile API (FHIR), bez `https://` i be
   "aud": "<authDomain>/api/auth/v1/token",
   "sub": "login::<UUID użytkownika lub konta>::<apiDomain>",
   "iat": 1798016400,
-  "exp": 1798018200
+  "exp": 1798016520
 }
 ```
 

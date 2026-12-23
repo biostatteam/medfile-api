@@ -49,7 +49,7 @@ $masterToken = (new Builder(new JoseEncoder(), ChainedFormatter::withUnixTimesta
     ->issuedBy($config['ISSUER'])
     ->permittedFor($config['AUDIENCE'])
     ->issuedAt(new DateTimeImmutable())
-    ->expiresAt(new DateTimeImmutable('+1 hour'))
+    ->expiresAt(new DateTimeImmutable('+2 minutes'))
     ->relatedTo($config['RELATED_TO'])
     ->getToken(new Sha256(), InMemory::plainText(file_get_contents($pemFile)))
     ->toString();
