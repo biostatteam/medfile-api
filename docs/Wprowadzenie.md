@@ -20,7 +20,7 @@
 
 Przed rozpoczęciem autoryzacji klient musi zarejestrować swój klucz publiczny RSA256 w aplikacji Medfile App:
 
-1. Wygeneruj parę kluczy RSA256 (procedura opisana w [Specyfikacji Auth Service](./Specyfikacja-Medfile-Auth-Service.md)).
+1. Wygeneruj parę kluczy RSA256 (procedura opisana w [dokumentacji Medfile Auth Service API](https://github.com/biostatteam/medfile-auth/blob/main/Wprowadzenie.md#klucz-publiczny)).
 2. Zaloguj się do Medfile App i przejdź do **Moje konto > Centrum zarządzania API**, zakładka **API do zarządzania danymi w Medfile**.
 3. W sekcji **Plik klucza publicznego** (pod kartą **Auth Service API**) wgraj plik klucza publicznego (`public_key.pem`).
 

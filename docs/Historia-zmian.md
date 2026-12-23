@@ -26,6 +26,7 @@ Zmiany w Medfile FHIR API i w dokumentacji, od najnowszych.
 
 - Nowa strona [Formularze](./Przypadki-użycia-formularze.md#formularze): wersje formularza, pola i rozszerzenia zasobów Questionnaire i QuestionnaireResponse, typy pól, pola złożone, odbiorca formularza Medsign, odpowiedzi kodowane, parametry wyszukiwania, wydruk i formularze systemowe.
 - Nowa strona [Zapis wypełnień formularzy](./Przypadki-użycia-formularze-zapis.md#zapis-wypełnień-formularzy): rodzaje formularzy, dodawanie i poprawianie wypełnienia, zasady zapisu odpowiedzi, pól złożonych i załączników, formularz Medsign wypełniony przez opiekuna, kody odpowiedzi i błędy.
+- Wspólny opis kluczy i tokenów oraz logowanie do aplikacji Medfile przeniesiono do osobnej dokumentacji [Medfile Auth Service API](https://github.com/biostatteam/medfile-auth). [Specyfikacja Medfile Auth Service](./Specyfikacja-Medfile-Auth-Service.md) opisuje teraz tylko dostęp do Medfile API (FHIR).
 
 # Wersja 1.6 (2026-11-23)
 
